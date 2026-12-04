@@ -1,0 +1,5 @@
+﻿arquivo;fluido;glicol_g;agua_g;massa_total_g;glicol_porcentagem_em_massa;data_coleta;trecho_usado_s;calor_especifico_J_kgK;incerteza_J_kgK;referencia_J_kgK;diferenca_porcentagem;observacao
+01_agua_354g.csv;água;0;354;354;0;27/11/2026;148 a 379;—;—;4183;—;Calibração do pote: C = 84 ± 31 J/K (supondo c da água = 4183 J/(kg·K))
+02_glicol50_286g.csv;mistura 50%;144;142;286;50,3;29/11/2026;436 a 767;3600;132;3482;3,4;Começou em 11 °C (12 °C abaixo da sala); trecho usado em volta da T ambiente
+03_glicol75_297g.csv;mistura 75%;223;74;297;75,1;29/11/2026;230 a 474;2949;125;2990;-1,4;Anotada como 70/30 na coleta, mas em massa é 75% de glicol
+04_glicol100_488g.csv;etilenoglicol puro;488;0;488;100;29/11/2026;417 a 656;2549;137;2460;3,6;Começou acima da T ambiente; usado só o trecho final estável

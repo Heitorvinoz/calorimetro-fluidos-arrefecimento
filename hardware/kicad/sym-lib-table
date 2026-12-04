@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "calor")(type "KiCad")(uri "${KIPRJMOD}/calor.kicad_sym")(options "")(descr "Módulos do projeto"))
+)
