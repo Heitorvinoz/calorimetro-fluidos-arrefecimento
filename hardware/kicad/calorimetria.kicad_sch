@@ -1,4 +1,4 @@
-(kicad_sch (version 20230121) (generator eeschema) (uuid 8847937e-91af-43fe-9845-b4b429826095) (paper "A4") (title_block (title "Calorimetria elétrica com Arduino UNO") (date "2026-11-07") (rev "2") (company "IFSP São José dos Campos") (comment 1 "Física Teórica 2 + Física Experimental 3 + Programação 1")) (lib_symbols (symbol "MCU_Module:Arduino_UNO_R3" (in_bom yes) (on_board yes)
+(kicad_sch (version 20230121) (generator eeschema) (uuid 8847937e-91af-43fe-9845-b4b429826095) (paper "A4") (title_block (title "Calorimetria elétrica com Arduino UNO") (date "2026-11-07") (rev "2") (company "IFSP São José dos Campos") (comment 1 "Física Teórica 2 + Física Experimental 2 + Programação 1")) (lib_symbols (symbol "MCU_Module:Arduino_UNO_R3" (in_bom yes) (on_board yes)
     (property "Reference" "A" (at -10.16 23.495 0)
       (effects (font (size 1.27 1.27)) (justify left bottom))
     )

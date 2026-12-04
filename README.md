@@ -6,7 +6,7 @@ Para responder a essa pergunta, montamos um calorímetro elétrico de baixo cust
 
 > **Resposta curta:** a mistura 50/50 conserva **(86 ± 3) %** da capacidade da água de absorver calor. Ela perde cerca de 14 % e, em troca, só congela por volta de −37 °C e só ferve por volta de 107 °C.
 
-Trabalho interdisciplinar de **Física Experimental 3, Física Teórica 2 e Programação 1** do curso de Engenharia de Controle e Automação do **IFSP São José dos Campos** (2º semestre de 2026).
+Trabalho interdisciplinar de **Física Experimental 2, Física Teórica 2 e Programação 1** do curso de Engenharia de Controle e Automação do **IFSP São José dos Campos** (2º semestre de 2026).
 
 <p align="center">
   <a href="https://youtu.be/zOD5uRvTRxQ">
@@ -245,7 +245,7 @@ O script calcula o calor específico de cada fluido a partir dos CSVs em [dados/
 - Lucas de Sousa Araujo
 - Pedro Henrique de Azevedo Landim
 
-**Orientação:** Profa. Dra. Kenya Aparecida Alves (Física Experimental 3) e Profa. Amita (Programação 1), com a disciplina de Física Teórica 2.
+**Orientação:** Profa. Dra. Kenya Aparecida Alves (Física Experimental 2) e Profa. Amita (Programação 1), com a disciplina de Física Teórica 2.
 **Instituição:** Instituto Federal de São Paulo, campus São José dos Campos, Engenharia de Controle e Automação.
 
 ---
